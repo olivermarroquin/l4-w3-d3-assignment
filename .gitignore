@@ -1,0 +1,11 @@
+# Personal notes
+notes.md
+
+# Node / frontend
+node_modules/
+dist/
+
+# Python / backend
+.venv/
+__pycache__/
+*.pyc
